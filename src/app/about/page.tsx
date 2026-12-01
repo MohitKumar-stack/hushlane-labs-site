@@ -25,7 +25,7 @@ const values = [
 export const metadata = pageMetadata({
   title: "About Hushlane Labs | White-Label Studio",
   description:
-    "Hushlane Labs is a quiet, reliable white-label partner for agencies in the USA, UK, Australia, and Canada. Your brand. Our build.",
+    "Hushlane Labs is a quiet, reliable white-label partner for agencies in the USA, UK, Australia and Canada. NDA first, clean handoff. Your brand. Our build.",
   path: "/about",
 })
 

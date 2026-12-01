@@ -5,7 +5,7 @@ import { site } from "@/lib/site"
 export const metadata = pageMetadata({
   title: "Privacy Policy | Hushlane Labs",
   description:
-    "How Hushlane Labs handles information submitted through hushlanelabs.com, including the contact form, email, and optional analytics.",
+    "How Hushlane Labs handles information sent through hushlanelabs.com, including the contact form, email and optional analytics, and how to ask about your data.",
   path: "/privacy",
 })
 

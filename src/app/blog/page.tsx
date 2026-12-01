@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/seo"
 export const metadata = pageMetadata({
   title: "Agency Delivery Notes | Hushlane Labs",
   description:
-    "Practical notes for agencies on white-label web development, AI automation, outsourcing, and how to choose a build partner.",
+    "Practical notes for agencies on white-label web development, AI automation, outsourcing and how to choose a build partner, written from real delivery work.",
   path: "/blog",
 })
 

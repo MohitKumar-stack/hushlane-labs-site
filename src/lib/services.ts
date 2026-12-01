@@ -116,7 +116,7 @@ export const services: Service[] = [
     h1: "White-label app development your clients never trace",
     metaTitle: "White Label App Development Partner | Hushlane Labs",
     metaDescription:
-      "White label app development for agencies. iOS and Android products, device QA, and store handoff, with your client's name on the listing.",
+      "White-label app development for agencies: scoped to your proposal, with installable builds, client-owned services, a store checklist and a clean handoff.",
     lede: "iOS and Android products built from a repository your agency owns, with store listings that name your client.",
     card: "Phone apps with store listings, bundle IDs, and support emails that belong to your client from the first build.",
     overview:

@@ -2,7 +2,7 @@ export const site = {
   name: "Hushlane Labs",
   tagline: "Your brand. Our build.",
   description:
-    "White-label tech, product, and AI automation for agencies in the USA, UK, Australia, and Canada.",
+    "White-label web development, app builds and AI automation for agencies in the USA, UK, Australia and Canada. Your brand. Our build. NDA first, clean handoff.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://hushlanelabs.com",
   email: "hello@hushlanelabs.com",
   linkedin:

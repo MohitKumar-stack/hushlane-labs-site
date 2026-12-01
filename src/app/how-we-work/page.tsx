@@ -16,7 +16,7 @@ import { pageMetadata } from "@/lib/seo"
 export const metadata = pageMetadata({
   title: "How We Work With Agencies | Hushlane Labs",
   description:
-    "The working agreement: NDA first, a private build, dated reviews, and a handoff or retainer. No contact with your client unless you ask.",
+    "The working agreement: NDA first, a private build, dated reviews, and a handoff or retainer. No contact with your client unless you ask and a named lead.",
   path: "/how-we-work",
 })
 
