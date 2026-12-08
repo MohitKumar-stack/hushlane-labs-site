@@ -1,0 +1,110 @@
+---
+title: "How to Scope a White Label App Project for Your Agency"
+metaTitle: "How to Scope a White Label App Project for Your Agency"
+description: "Learn how agencies scope a white label app project before they sell it: what goes in the brief, what stays out, and how to plan handoff and store release."
+date: "2026-12-08"
+updated: "2026-12-08"
+category: Delivery
+service: white-label-app-development
+tags:
+  - Agencies
+  - App development
+  - Scoping
+---
+
+White label app development goes wrong most often before a single screen is built. The agency sells an app in one sentence, the partner reads a different sentence, and the gap between them turns into extra screens, late dates and an awkward call with the client. This note explains how an agency can scope a white label app project before it is sold, so the first release is small enough to finish and clear enough to hand over. It draws on how Hushlane Labs works with agencies in the United States, the United Kingdom, Australia and Canada, with delivery based in India.
+
+## Why white label app development needs a tighter scope than a website
+
+A website can be fixed after launch without much fuss. An app has a store review in the middle, a developer account that someone has to own, and a build that lives on the client's phone. That makes the first scope more important, because changes cost more once the listing, the bundle ID and the support address are set.
+
+There is also a trust problem. White label app development is where a partner is easiest to spot. A splash screen, a bundle ID or a support address can give the studio away. Because of this, the scope should name who owns each of those items before work starts, not in the week of submission.
+
+A good scope does three jobs. It says what the first release includes. It says what it does not include, in writing. And it names who owns every account the app depends on. If your proposal covers those three, most later disputes never start.
+
+## Write the brief from the proposal you already sold
+
+The brief should be the proposal, not a new document. Start from the product you described to the client: onboarding, the core loop, accounts if the job needs them, and the screens the proposal named. Anything that is not in the proposal is not in the first release until someone approves it in writing.
+
+Keep the brief short and specific:
+
+- **The outcome.** One sentence on what a person can do in the app on day one that they could not do before.
+- **The core loop.** The single path a user takes most often, from opening the app to the result they came for.
+- **The screens.** A list of the screens the proposal named, with a line on what each one does.
+- **The accounts.** Whether users sign in, and what the app needs from a backend.
+- **The out-of-scope list.** Features that were discussed and left out, so nobody assumes they are included.
+
+Push back on screens that exist only because a template had them. A smaller app the client's team can explain is easier to launch than a larger one nobody can describe. If a feature is a maybe, put it on the out-of-scope list with the words "later release" and move on.
+
+Tablet layouts are a good example. Treat phone as the default unless the brief says otherwise, and list tablet layouts as a separate line so they cannot hide inside the words "mobile app."
+
+## Decide what the agency owns and what the partner builds
+
+The cleanest way to keep a white label app project under control is to divide the work by ownership rather than by task. The agency owns the client relationship, the proposal, the developer account decision and the final sign-off. The partner owns the build, the device testing and the notes a next developer would need.
+
+Write down who owns each of these before the first installable build:
+
+- **The repository.** It should sit in your agency's or your client's GitHub organization from day one.
+- **The store developer account.** Publishing should happen from an account your agency or your client controls. We do not ship consumer apps from a Hushlane developer account.
+- **The backend.** The client's API, Firebase or Supabase. Data should not live in an account the partner owns.
+- **Client-owned services.** Push, crash reporting and analytics should be wired to accounts the client already controls, so alerts do not arrive in the partner's inbox.
+
+If you are working out your own commercial side, the post on [how to price and mark up white label development work](/blog/white-label-development-pricing) covers cost base, markup and change requests. The terms that sit around the scope, such as NDA, ownership and exit, are in [what a white label development agreement should include](/blog/white-label-development-agreement).
+
+## Plan installable builds and reviews, not slide decks
+
+A scope for an app should say how the client will see progress. A narrated video is not the same as a build someone can hold. We recommend weekly installable builds that your team can put on a phone, so the review is about the real product.
+
+A simple review rhythm works well:
+
+1. **Day-one path.** Agree the journey a person takes on the first open, including the empty states around it. This is the part of an app that clients remember.
+2. **Weekly installs.** Your team gets a build every week, on their own phone, against the scope you wrote.
+3. **Real devices.** The release is tested on hardware before anyone talks about the store, covering current OS versions, small phones and large type. A simulator screenshot is not proof.
+4. **Written changes.** A request outside the written scope is described, scheduled and approved before work starts.
+
+Where the framework is a choice, make it for the team that will inherit the app. React Native or Flutter can be the right trade for one codebase on iOS and Android, but the decision should rest on who will maintain it later, not on the partner's habit.
+
+For a worked example of a consumer app built across web and mobile, see the [Lumic case study](/work/lumic). It shows the shape of a finished product: a live app, a web experience and a clear role for the builder.
+
+## Prepare the store release before you need it
+
+Store review is slow, and it is the part of a project that surprises agencies the most. The scope should include a store checklist so that nothing about the listing is left for the last week.
+
+The checklist should cover the listing slots, the screenshots, the privacy questionnaire and the review notes. Your agency, or your client, submits from the account it controls. If the store rejects the build, the partner fixes the build. The partner does not take the client call to explain it.
+
+Agree a defined window for review feedback. After that window the work either ends in a handoff or continues as a retainer. Keep those as two separate choices, and do not hide a retainer inside the build price. The [service page for white label app development](/services/white-label-app-development) lists what we prepare for submission, and the [working agreement](/how-we-work) shows the order we follow: NDA, boundary, build in your workspace, dated reviews, then ship and either leave or stay.
+
+## What to include in the handoff
+
+The handoff is part of the scope, not an afterthought. Write down what you will receive at the end so there is no argument about it later:
+
+- The repository, with its history.
+- The environments used for review, and a list of who can reach production.
+- Notes detailed enough for a developer who was not on the project to run the app.
+- Removal of the partner's access to the repository, accounts and chat channels on the handoff date.
+
+If a developer you hire next year can open the repository, read the notes and ship a fix, the handoff did its job. If they cannot, the scope was missing a line.
+
+When your scope is ready, send it to a partner who will read it as written. If you already have a proposal you have closed, [contact us](/contact) with the brief and the date the client expects. We will tell you what we can take, what has to be cut and whether the date holds. Please do not send passwords or customer records in the first email.
+
+## Frequently asked questions
+
+### What should a white label app brief include?
+
+A short brief with the outcome, the core loop, the list of screens named in the proposal, the accounts the app needs, and a written out-of-scope list. It should be taken from the proposal you already sold, not written from scratch.
+
+### Who owns the store developer account?
+
+Your client, or your agency if you resell the product. We do not ship consumer apps from a Hushlane developer account, so the account that publishes the app stays with the party that owns the product.
+
+### Will the partner join our client calls?
+
+Not by default. Reviews happen with your team. If you want the partner in the room, you send the invite and you stay on the call.
+
+### Can a partner continue an app another team started?
+
+Yes, after reading the repository. You should get a note on what would be kept and what would be rewritten before the rest is quoted.
+
+### Are tablet layouts part of the first release?
+
+Phone first, unless the brief says otherwise. Tablet layouts should be a separate line in the scope so they cannot hide inside the words "mobile app."
