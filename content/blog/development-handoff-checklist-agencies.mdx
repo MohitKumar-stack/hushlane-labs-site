@@ -1,0 +1,122 @@
+---
+title: "Development Handoff Checklist for Agencies and Partners"
+metaTitle: "Development Handoff Checklist for Agencies and Partners"
+description: "A practical development handoff checklist for agencies: repos, accounts, environments, docs and sign-off, so your team can run the work after handoff."
+date: "2026-12-10"
+updated: "2026-12-10"
+category: Delivery
+service: white-label-web-development
+tags:
+  - Agencies
+  - Delivery
+  - Handoff
+---
+
+A development handoff checklist is the list an agency and its build partner agree on before the work ends, so that the day the partner leaves is boring. Handoff goes wrong in a predictable way. The code is finished, the client is happy, and then someone asks who holds the hosting login, where the environment variables live, or how to deploy a fix on a Friday. This note is a checklist you can run against any project, written from how Hushlane Labs works with agencies in the United States, the United Kingdom, Australia and Canada, with delivery based in India.
+
+The goal of a handoff is simple. A person who was not on the project should be able to run it, change it and ship it, without calling the partner to ask where things are.
+
+## What a development handoff checklist should cover
+
+Think of handoff as five things changing hands: the code, the accounts, the environments, the documents, and the responsibility for what happens next. If any one of them is missing, the handoff is incomplete, even if the build is good.
+
+Agree on the checklist at the start, not in the last week. The cleanest place for it is the statement of work. On our side, the boundary document names the outcome, what is out of scope, the milestones, who has access to what, and who may speak to the end client. The handoff list belongs next to it. If it is not written, it is not promised.
+
+Also decide early whether the job ends in a clean handoff or continues as a retainer. These are separate choices. A retainer should not be hidden inside the build price, and a handoff should not depend on one.
+
+## Repositories and code
+
+Start with the code, because it is the part everyone thinks is done.
+
+- The repository sits in your GitHub organization, or the client's, and has done so since day one. It should not be moved from a personal account at the end.
+- One repository per engagement, so the work is not mixed with another client's code.
+- The full history comes with it, not a zipped snapshot.
+- Branches are cleaned up and the default branch is the one that is deployed.
+- A short README explains how to install, run and test the project.
+- Third-party libraries, templates and fonts are listed, with any licence that limits how the client can use them.
+- The partner confirms they do not keep a private copy to reuse or resell.
+
+Ownership should be one plain sentence: the party named in the statement of work owns the code once the related invoices are paid. If you want the wording for that clause, the [white label development agreement](/blog/white-label-development-agreement) note covers it.
+
+## Accounts and access
+
+Most of the leverage in a project sits in the accounts, not the code. Check each of these is in the agency's or the client's name before handoff:
+
+- Hosting project and any cloud console
+- Domain and DNS
+- Analytics property
+- Design files and design tool seats
+- App store listings, if the project includes an app
+- Email, payment and any other third-party service the product depends on
+
+Then check where the secrets are. Passwords and API keys belong in a manager your agency or your client owns. They do not belong in chat, and they do not belong in the partner's personal accounts. Rotate any key that was ever shared in a message.
+
+Finally, plan how access ends. On the handoff date the partner should remove themselves from the repository, the hosting project, the analytics property and the chat channel. You should be able to check that in an afternoon. If the partner already has a written checklist for it, that is a good sign.
+
+## Environments, deploys and documents
+
+This is the part most handoffs skip, and the part that hurts most on the first bad day.
+
+**Environments.** List every environment that exists: local, staging, production. For each, note where it runs, who can reach it and which settings differ. Preview links used during the build should either be removed or moved into your accounts.
+
+**Deploys.** Write down how a change gets to production. Which branch triggers it, who approves it, and how to roll back. If deployment depends on one person running a command on their own machine, fix that before handoff.
+
+**Configuration.** Keep a list of environment variables with a one-line purpose for each. Do not put the values in the document. Put the values in your vault.
+
+**Documents.** The next developer needs a note they can read in one sitting: what the system does, how the parts fit, what was decided and why, and what was left out on purpose. A short note that is accurate beats a long one that is stale. Include the list of open items and known issues, so nobody discovers them in production.
+
+If you are scoping an app, add the store checklist: which developer account owns the listing, what is submitted, and who handles review replies.
+
+## Sign-off, warranty and support after handoff
+
+Handoff is not finished when the files move. It is finished when someone on your side confirms it.
+
+1. Walk through the checklist together on a booked call, item by item.
+2. Have someone who was not on the project try to run the build from the README and the notes. Whatever they could not do becomes a fix.
+3. Confirm the access removal is done and tested.
+4. Record the sign-off in writing, with the date.
+
+Then agree what happens after. Our statement of work names a warranty window for fixes to defects in the agreed scope, so both sides know how long that cover lasts. Anything outside the agreed scope is a new request, described and approved in writing before work starts. If you want ongoing help, a retainer is a separate choice with its own terms.
+
+Treat the first week after handoff as a test of the documents. Questions your team asks the partner are a list of what was missing, and the answers should go into the notes, not stay in a chat thread.
+
+## A short checklist you can copy
+
+Run this against any project, ours or anyone else's.
+
+1. The repository is in your or your client's organization, with full history.
+2. A README explains how to install, run and test it.
+3. Hosting, domain, analytics, design files and listings are in your or your client's name.
+4. Secrets are in a vault you own, and shared keys have been rotated.
+5. Every environment is listed, with who can reach it.
+6. The deploy process and rollback are written down.
+7. Environment variables are listed, with a purpose for each.
+8. A note covers how the system fits together, decisions made and known issues.
+9. Partner access is removed and the removal is checked.
+10. Sign-off is recorded in writing, with the warranty window and any retainer decision named.
+
+If a partner resists writing any of these down, you have learned something before it cost you anything. For the questions to ask before you hire, see [what to ask a white-label partner](/blog/what-to-ask-a-white-label-partner). For the full order we follow, from NDA to handoff, read [how we work](/how-we-work), and for the kinds of work we take, see our [services](/services).
+
+If you have a proposal you have already sold and want a view on the handoff terms, [contact us](/contact) with the brief and the date the client expects. Please do not send passwords or customer records in the first email. The mutual NDA comes first.
+
+## Frequently asked questions
+
+### What should a development handoff checklist include?
+
+It should cover the code and repository, the accounts and access, the environments and deploy process, the documents the next developer needs, and a written sign-off. If any of those five is missing, the handoff is incomplete.
+
+### Who should own the repository and accounts at handoff?
+
+The repository, hosting, domain, analytics and any listings should be in the agency's or the client's name from day one. The party named in the statement of work owns the code once the related invoices are paid.
+
+### How do you remove a partner's access safely?
+
+On the handoff date the partner removes themselves from the repository, the hosting project, the analytics property and the chat channel. You should be able to check that in an afternoon. Rotate any key that was ever shared in a message.
+
+### What documents does the next developer need?
+
+A short note on what the system does, how the parts fit, which decisions were made and why, and what is out of scope. Add the list of environments, the deploy and rollback steps, the environment variable list and any known issues.
+
+### Is a handoff the same as a retainer?
+
+No. A handoff ends the engagement with the code, access and notes in your hands. A retainer is a separate choice with its own terms, and it should not be hidden inside the build price.
