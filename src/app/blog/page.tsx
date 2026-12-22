@@ -23,7 +23,7 @@ export default function BlogPage() {
               { name: "Notes", path: "/blog" },
             ]}
           />
-          <h1 className="mt-8 max-w-3xl text-4xl font-medium tracking-tight sm:text-5xl">Notes</h1>
+          <h1 className="mt-8 max-w-3xl text-4xl font-medium tracking-tight sm:text-5xl">Notes on White Label Development for Agencies</h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             Occasional writing on delivery. This journal is set up and indexed. It is not in the main navigation yet.
           </p>

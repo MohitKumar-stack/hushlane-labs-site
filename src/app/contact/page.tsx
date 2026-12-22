@@ -22,7 +22,7 @@ export default function ContactPage() {
       />
       <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
-          <h1 className="text-4xl font-medium tracking-tight text-balance sm:text-5xl">Talk to Hushlane</h1>
+          <h1 className="text-4xl font-medium tracking-tight text-balance sm:text-5xl">Talk to Hushlane Labs About a White Label Build</h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
             Book a free 30-minute call with a Google Meet link, or send a brief. We reply within 24 hours. Email{" "}
             <a className="text-foreground underline underline-offset-4" href={`mailto:${site.email}`}>

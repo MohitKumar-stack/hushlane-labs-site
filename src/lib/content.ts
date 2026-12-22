@@ -7,6 +7,7 @@ export type Screenshot = { src: string; alt: string; width: number; height: numb
 export type CaseStudy = {
   slug: string
   title: string
+  h1: string
   summary: string
   url: string
   industry: string
@@ -98,6 +99,7 @@ export function getCaseStudies(): CaseStudy[] {
       return {
         slug,
         title: requiredString(record, "title", slug),
+        h1: typeof record.h1 === "string" && record.h1.trim() ? record.h1.trim() : requiredString(record, "title", slug),
         summary: requiredString(record, "summary", slug),
         url,
         industry: requiredString(record, "industry", slug),

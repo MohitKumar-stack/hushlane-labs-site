@@ -80,7 +80,7 @@ export default async function CaseStudyPage({
             ))}
           </ul>
           <h1 className="mt-4 max-w-3xl text-4xl font-medium tracking-tight text-balance sm:text-5xl">
-            {study.title}
+            {study.h1}
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">{study.summary}</p>
           <p className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm">

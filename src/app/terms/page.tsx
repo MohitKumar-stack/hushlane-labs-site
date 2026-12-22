@@ -18,7 +18,7 @@ export default function TermsPage() {
           { name: "Terms", path: "/terms" },
         ]}
       />
-      <h1 className="mt-8 text-4xl font-medium tracking-tight">Terms</h1>
+      <h1 className="mt-8 text-4xl font-medium tracking-tight">Terms of Use for the Hushlane Labs Website</h1>
       <p className="mt-4 text-sm text-muted-foreground">Last updated {site.legalUpdated}</p>
       <div className="mt-8 space-y-4 leading-relaxed text-muted-foreground">
         <p>
